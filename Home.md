@@ -1,4 +1,4 @@
-### Welcome to the Queckly wiki!
+# Welcome to the Queckly wiki!
 
 I will write something about the app later.
 
