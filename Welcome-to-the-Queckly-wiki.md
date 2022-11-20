@@ -1,4 +1,4 @@
-# Welcome to the Queckly wiki!
+# Content
 
 A proper home page, as many other things around here, is still to come.
 
