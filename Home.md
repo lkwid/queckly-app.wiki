@@ -1,6 +1,6 @@
 # Content
 
-Welcome to the Queckly wiki
+Welcome to the Queckly wiki !
 
 A proper home page, as many other things around here, is still to come.
 
