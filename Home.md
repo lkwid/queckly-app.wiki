@@ -1,6 +1,6 @@
 # Welcome to the Queckly wiki!
 
-A proper home page, as many things, is still to come.
+A proper home page, as many other things around here, is still to come.
 
 To-be sections:
 1. Introduction
