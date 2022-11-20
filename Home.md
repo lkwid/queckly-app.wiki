@@ -1,6 +1,6 @@
 # Welcome to the Queckly wiki!
 
-I will write something about the app later.
+A proper home page, as many things, is still to come.
 
 To-be sections:
 1. Introduction
